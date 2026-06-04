@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif; /* Простой стандартный шрифт */
+}
+
+
+.navbar {
+  background-color: #1a1a1a; /* Темный цвет фона, как на картинке */
+  display: flex;
+  justify-content: space-between; 
+  align-items: center; 
+  padding: 15px 30px; /* Отступы внутри шапки: 15px сверху/снизу, 30px слева/справа */
+}
+
+/* Стили для логотипа */
+.logo {
+  color: #ffffff;
+  font-weight: bold;
+  letter-spacing: 2px; /* Расстояние между буквами */
+}
+
+/* Контейнер, который объединяет ссылки и кнопку справа */
+.nav-container {
+  display: flex;
+  align-items: center;
+  gap: 30px; /* Расстояние между меню и кнопкой Contact */
+}
+
+/* Стили для списка ссылок */
+.nav-links {
+  display: flex;
+  list-style: none; /* Убираем стандартные точки (маркеры) списков */
+  gap: 20px; /* Расстояние между самими ссылками */
+}
+
+/* Стили для текста внутри ссылок */
+.nav-links a {
+  color: #aaaaaa; /* Сероватый цвет текста, как на макете */
+  text-decoration: none; /* Убираем нижнее подчеркивание */
+  font-size: 14px;
+  transition: color 0.3s; /* Плавная смена цвета при наведении */
+}
+
+/* Эффект при наведении мышки на ссылку */
+.nav-links a:hover {
+  color: #ffffff; /* Ссылка становится белой */
+}
+
+/* Стили для кнопки Contact */
+.btn-contact {
+  background-color: #007a99; /* Сине-бирюзовый цвет */
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 20px; /* Внутренние отступы кнопки */
+  border-radius: 20px; /* Скругление углов, чтобы кнопка была овальной */
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+/* Эффект при наведении на кнопку */
+.btn-contact:hover {
+  background-color: #0099bc; /* Кнопка становится чуть ярче */
+}
